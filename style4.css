@@ -1,0 +1,12 @@
+
+.ingredient {   
+    display: inline;
+    margin-right: 10px; }
+         
+ /* .title {
+    visibility: hidden;
+}  */
+
+  .title {
+   display: none;
+}  
